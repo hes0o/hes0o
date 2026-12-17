@@ -1,51 +1,44 @@
-# 👋 Hi, I'm Hesoo
+# Hassan Chawa
 
-**Backend / Full-Stack Engineer | AI Systems & Security**
+**Backend & AI Engineering Student | Python, FastAPI, PostgreSQL, RAG**
 
-I build production-oriented full-stack systems, AI applications, and security tooling. My engineering focus lies in backend architecture, LLM/RAG integrations, distributed applications, and robust deployment pipelines. 
+Software Engineering student at Fırat University, building backend systems and AI features in Python. I care most about system design and software architecture: data modeling, authentication and permissions, and how services fit together.
 
----
+*Fırat Üniversitesi Yazılım Mühendisliği öğrencisiyim. Python ile backend sistemleri ve yapay zekâ özellikleri geliştiriyor, sistem tasarımına ve yazılım mimarisine önem veriyorum.*
 
-### 🛠️ Core Engineering Stack
-
-* **Backend & Systems:** FastAPI, Node.js (Express), PHP, .NET Core, Python, C#
-* **Frontend Architecture:** Next.js, React, TypeScript, Tailwind CSS
-* **Databases & Search:** PostgreSQL (pgvector), MongoDB, MySQL
-* **AI & Security:** RAG Pipelines, Google Gemini API, Prompt Engineering, JWT Auth, OAuth, Rate Limiting
-* **DevOps & Infrastructure:** Docker, Docker Compose, GitHub Actions (CI/CD), Nginx, Debian Linux
+**Open to internships and junior roles (remote or on-site) / Staj ve junior pozisyonlara açığım.**
 
 ---
 
-### 🚀 Featured Systems & Architecture
+### Core focus
 
-* **[CVE Analyzer Assistant](https://github.com/hes0o/cve-analyzer-assistant)** 
-  * **Domain:** Security & AI 
-  * **Architecture:** FastAPI backend orchestrating NVD/CISA KEV data ingestion, PostgreSQL + pgvector for semantic search, and RAG pipelines for threat analysis.
+* **Backend:** Python, FastAPI, REST API design, JWT authentication, role-based access
+* **Data:** PostgreSQL, pgvector
+* **AI:** RAG pipelines with LLM APIs (Google Gemini)
+* **Also used in my projects:** Docker, GitHub Actions, Nginx, Linux (Debian), Node.js, Next.js, .NET, MongoDB
 
-* **[HedeFly](https://github.com/hes0o/hedefly-showcase)**
-  * **Domain:** Full-Stack SaaS
-  * **Architecture:** Decoupled Next.js frontend and Express/MongoDB backend. Features real-time Socket.IO communication, AI function calling, and containerized CI/CD deployment.
+---
 
-* **[IsLink](https://github.com/hes0o/IsLink)**
-  * **Domain:** Freelance Marketplace
-  * **Architecture:** Hybrid database strategy (PostgreSQL for transactions, MongoDB for chat). Built with .NET 8 API, React 18, and Groq AI for project matching.
+### Featured projects
 
-* **[Modern E commerce](https://github.com/hes0o/Modern-E-Commerce-System-Modern-E-Ticaret-Sistemi)**
-  * **Domain:** Business Operations
-  * **Architecture:** Secure FastApi/PostgreSQL 16 Full-stack e-commerce platform: a customer storefront and an admin panel on top of a FastAPI + PostgreSQL backend, with role-based permissions, transactional stock handling, an order state machine and a tamper-proof audit log.
+* **[Modern E-Commerce System](https://github.com/hes0o/Modern-E-Commerce-System-Modern-E-Ticaret-Sistemi)** (FastAPI, PostgreSQL 16)
+  * Customer storefront and admin panel on a FastAPI + PostgreSQL backend, with role-based permissions, transactional stock handling, an order state machine and a tamper-proof audit log.
 
-### 🌐 Production Systems & Live Applications
+* **[CVE Analyzer Assistant](https://github.com/hes0o/cve-analyzer-assistant)** (FastAPI, PostgreSQL + pgvector, RAG)
+  * Ingests NVD / CISA KEV data, uses semantic search over pgvector, and runs RAG pipelines for threat analysis.
 
-* **Hedefly** — Full-stack personal productivity & goal management platform.
-  * **Architecture:** Next.js, Node.js / Express, MongoDB, Docker, Nginx reverse proxy.
-  * **Deployment:** Hosted and maintained on an independent Linux (Debian) production server.
-  * **Live Demo:** [hedefly.shawa.com.tr](https://hedefly.shawa.com.tr)
+* **[IsLink](https://github.com/hes0o/IsLink)** (.NET 8, React, PostgreSQL + MongoDB)
+  * Freelance marketplace with a hybrid database design: PostgreSQL for transactions, MongoDB for chat. Uses Groq AI for project matching.
 
-* **Beroea** — Digital startup platform and service architecture.
-  * **Architecture:** Next.js, React, TypeScript, Tailwind CSS.
-  * **Live Demo:** [beroea.shawa.com.tr](https://beroea.shawa.com.tr)
+* **[Garak LLM Security Research](https://github.com/hes0o/garak-llm-security-research)**
+  * Running and analyzing vulnerability probes against large language models with the Garak framework.
 
-### 📫 Connect With Me
+### Live
 
-* **LinkedIn:** [Hassan-Chawa](https://linkedin.com/in/hassan-chawa-15b9592b3)
+* **Hedefly**: personal productivity and goal platform (Next.js, Express, MongoDB, Docker, Nginx) running on my own Debian server. Source is private; a showcase is in [hedefly-showcase](https://github.com/hes0o/hedefly-showcase). [hedefly.shawa.com.tr](https://hedefly.shawa.com.tr)
+* **Beroea**: digital startup platform (Next.js, React, TypeScript). [beroea.shawa.com.tr](https://beroea.shawa.com.tr)
+
+### Contact
+
+* **LinkedIn:** [Hassan Chawa](https://linkedin.com/in/hassan-chawa-15b9592b3)
 * **Email:** hassanshawa30@gmail.com
