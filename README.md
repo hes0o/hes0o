@@ -22,7 +22,7 @@ Software Engineering student at Fırat University, building backend systems and 
 ### Featured projects
 
 * **[Modern E-Commerce System](https://github.com/hes0o/Modern-E-Commerce-System-Modern-E-Ticaret-Sistemi)** (FastAPI, PostgreSQL 16)
-  * Customer storefront and admin panel on a FastAPI + PostgreSQL backend, with role-based permissions, transactional stock handling, an order state machine and a tamper-proof audit log.
+  * Customer storefront and admin panel on a FastAPI + PostgreSQL backend, with role-based permissions and an order state machine.
 
 * **[CVE Analyzer Assistant](https://github.com/hes0o/cve-analyzer-assistant)** (FastAPI, PostgreSQL + pgvector, RAG)
   * Ingests NVD / CISA KEV data, uses semantic search over pgvector, and runs RAG pipelines for threat analysis.
@@ -31,7 +31,7 @@ Software Engineering student at Fırat University, building backend systems and 
   * Freelance marketplace with a hybrid database design: PostgreSQL for transactions, MongoDB for chat. Uses Groq AI for project matching.
 
 * **[Garak LLM Security Research](https://github.com/hes0o/garak-llm-security-research)**
-  * Running and analyzing vulnerability probes against large language models with the Garak framework.
+  * Experiments with the Garak LLM vulnerability scanner, with a technical report and a presentation (in Turkish).
 
 ### Live
 
